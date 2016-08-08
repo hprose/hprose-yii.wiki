@@ -1,1 +1,1 @@
-Welcome to the hprose-yii wiki!
+本扩展是为了让yii2.x版本中使用Hprose作为Server的目的来开发的，可以方便的使用yii2.x的特征来快速构建自己的服务
